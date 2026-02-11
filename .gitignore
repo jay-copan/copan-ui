@@ -1,0 +1,32 @@
+# Node.js dependencies
+/node_modules/
+
+# Build output
+/dist/
+build/
+
+# TypeScript compiled files
+/**/*.js
+/**/*.d.ts
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# npm debug files
+npm-debug.log*
+
+# VS Code settings
+.vscode/
+
+# Jest & other test coverage
+coverage/
+
+# Husky & git hooks files (in case you set them to be ignored)
+.husky/
+
+# .env files
+.env
